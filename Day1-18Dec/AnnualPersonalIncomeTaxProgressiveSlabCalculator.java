@@ -22,7 +22,7 @@ public class AnnualPersonalIncomeTaxProgressiveSlabCalculator {
         double original_income = taxable_income;
 
         double base_tax = 0.0;
-        double cess, total_tax, net_take_home;
+        double cess = 0.0, total_tax = 0.0, net_take_home = 0.0;
 
         int i = 0;
 
