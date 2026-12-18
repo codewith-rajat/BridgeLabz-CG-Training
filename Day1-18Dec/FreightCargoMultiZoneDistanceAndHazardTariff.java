@@ -1,4 +1,4 @@
-// Scenario
+// 2. Scenario
 // At Continental Haulage, dispatchers price shipments using destination zone ('N' = North Rs 12/kg, 'S' = South Rs 15/kg, 'E' = East Rs 18/kg, 'W' = West Rs 14/kg). Shipments weighing over 50 kg carry a 10% heavy-load handling fee, and hazardous cargo adds a flat Rs 500.00 safety escort surcharge. Finally, priority overnight service multiplies the combined charge by 1.25.
 // Calculate the full tariff for a 60 kg hazardous priority shipment heading to Zone 'E'.
 // Zone Base: Multiply weight by zone rate (N:12, S:15, E:18, W:14).
