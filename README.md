@@ -1,7 +1,4 @@
 # BRIDGELABZ – CG TRAINING
-## Problem Statements | Day 1 – Day 3
-
----
 
 # DAY 1 – 18/12/2026
 
@@ -323,3 +320,53 @@ Marks: 92, 88, 90
 ```text
 Percentage: 90.00% | Score: 9.00/10 | Standing: First Division with Distinction
 ```
+
+---
+
+## Problem Statement 12: Water Supply Meter Tiered Commercial Bill
+
+### Scenario
+
+CityWater bills shops in kiloliters: 0-20 kL @ Rs 15, 21-50 kL @ Rs 28, above 50 kL @ Rs 42. Shops using under 15 kL earn a Rs 100 conservation rebate; shops exceeding 60 kL pay a 12% water-stress levy on the usage charge.
+
+Calculate the bill for a restaurant consuming 65 kL for the current month.
+
+**1. Progressive Slabs:** First 20 @ Rs 15, next 30 @ Rs 28, remainder @ Rs 42.
+
+**2. Rebate / Levy:** Under 15 kL deducts Rs 100; above 60 kL adds 12% levy on usage charge.
+
+### Problem Requirement
+
+Compute a commercial water bill across three progressive slabs plus rebate or high-usage levy.
+
+### Sample Input
+
+Usage: 65 kL
+
+### Sample Output
+
+Usage Charge: Rs 1770.00 | Levy (12%): Rs 212.40 | Total: Rs 1982.40
+
+---
+
+
+# Problem Statement 13: Exact Change Coin & Note Minimum Breakdown
+
+### Scenario
+At Central Metro Vending, customers insert large notes and expect exact change in the fewest Indian notes/coins from Rs 500, 200, 100, 50, 20, 10, 5, 2, and 1.
+
+Compute change owed when a passenger pays Rs 2000 for a Rs 637 ticket and display the count of each note and coin handed back.
+
+### Problem Details
+**Change Owed:** Paid amount minus ticket fare.
+
+**Greedy Division:** Divide and take remainder sequentially from Rs 500 down to Re 1.
+
+### Problem Requirement
+Calculate exact change from Rs 2000 minus Rs 637 broken into standard Rupee denominations.
+
+### Sample Input
+Paid: Rs 2000 | Ticket Fare: Rs 637
+
+### Sample Output
+Change Owed: Rs 1363 500x2 | 200x1 | 100x1 | 50x1 | 10x1 | 2x1 | 1x1
