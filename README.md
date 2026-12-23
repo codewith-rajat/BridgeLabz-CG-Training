@@ -370,3 +370,62 @@ Paid: Rs 2000 | Ticket Fare: Rs 637
 
 ### Sample Output
 Change Owed: Rs 1363 500x2 | 200x1 | 100x1 | 50x1 | 10x1 | 2x1 | 1x1
+
+---
+
+# Day 4 - 22/12/2026
+
+## Problem Statement 14. Train Arrival Time Calculator (24-Hour Format)
+
+**Scenario**
+
+At Central Railway Station, announcer Meera needs to calculate the exact arrival time of an incoming train. Given its departure time in 24-hour HH:MM format and total journey duration in minutes, determine the arrival time and how many days later the train arrives.
+
+**Task**
+
+A train departs at 22:45 and has a journey duration of 195 minutes. Calculate its exact arrival time and day offset.
+
+**Logic / Steps**
+
+1. Convert the departure time into total minutes: `(hour * 60) + minute`.
+2. Add the total travel duration.
+3. Calculate days ahead using `totalMinutes / 1440`.
+4. Calculate remaining minutes using `totalMinutes % 1440`.
+5. Convert the remaining minutes back into hours and minutes.
+
+**Problem Requirement**
+
+Write a program to add travel duration to a given 24-hour departure time and correctly handle day rollover when the arrival time crosses midnight.
+
+**Sample Input**
+
+```text
+Departure Time: 22:45
+Travel Duration: 195 minutes
+```
+
+**Sample Output**
+
+```text
+Arrival Time: 02:00 (+1 day)
+```
+---
+## Problem Statement 15: Parcel Delivery Priority Lane Score Assigner
+
+### Scenario
+Before morning dispatch, supervisor Rakesh computes a simple numeric priority rating: fragile adds +40 points, perishable adds +50 points, express adds +30 points, and distance over 200 km adds +20 points. Ratings >= 80 label 'Tier-1 Urgent', 40-79 label 'Tier-2 Fast', and <40 label 'Tier-3 Standard'.
+
+Evaluate a fragile, express, 250 km parcel (non-perishable) and print its score and label.
+
+### Problem Details
+1. **Additive Points:** Fragile (+40), Perishable (+50), Express (+30), Distance > 200 km (+20).
+2. **Tiers:** >=80 Urgent, >=40 Fast, <40 Standard.
+
+### Problem Requirement
+Sum conditional priority points for a shipment and assign its urgency tier.
+
+### Sample Input
+Fragile: Yes | Perishable: No | Express: Yes | Distance: 250 km
+
+### Sample Output
+Priority Score: 90 | Tier: Tier-1 Urgent
